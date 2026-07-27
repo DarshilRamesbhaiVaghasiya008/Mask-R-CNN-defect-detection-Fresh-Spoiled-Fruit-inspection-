@@ -1,0 +1,3 @@
+final_label_id: 4
+final_label_name: Fresh Orange
+explanation: The item is classified as Fresh Orange based on 5 out of 5 views, with an average confidence of 0.94.
