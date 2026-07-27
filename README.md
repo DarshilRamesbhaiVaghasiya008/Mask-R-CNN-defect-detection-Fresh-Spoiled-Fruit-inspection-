@@ -1,0 +1,2 @@
+# Mask-R-CNN-defect-detection-Fresh-Spoiled-Fruit-inspection-
+Fresh and Spoiled Fruit &amp; Vegetable Inspection System using Mask R-CNN and Explainable AI. 12-class instance segmentation on 679 labeled images (COCO format). Achieved mAP@0.5 = 0.81. Includes SHAP + Saliency Map explanations. Hardware: Arduino Uno, load cell, servo motor, USB webcam. Tech: Python · PyTorch · Mask R-CNN · OpenCV · SHAP
