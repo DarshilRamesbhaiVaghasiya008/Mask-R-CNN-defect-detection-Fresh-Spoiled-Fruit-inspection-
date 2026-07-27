@@ -1,4 +1,3 @@
-# Mask-R-CNN-defect-detection-Fresh-Spoiled-Fruit-inspection-
 # Mask R-CNN Defect Detection — Fresh/Spoiled Fruit & Vegetable Inspection
 
 Automated quality inspection system combining low-cost hardware with 
