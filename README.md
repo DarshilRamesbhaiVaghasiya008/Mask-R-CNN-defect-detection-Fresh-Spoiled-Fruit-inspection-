@@ -19,7 +19,7 @@ deep learning and Explainable AI (SHAP + Saliency Maps).
 - PC — runs detection pipeline and XAI
 
 ## File Structure
-
+```
 ├── dataset/
 │ ├── train/ # Training images + annotations
 │ ├── valid/ # Validation images + annotations
@@ -43,7 +43,7 @@ deep learning and Explainable AI (SHAP + Saliency Maps).
 ├── train_log.txt # Full training log
 └── Report.pdf # Full project report
 
-
+```
 ## Explainable AI
 - **Saliency Maps** — edge-based (Sobel gradients), lightweight, real-time
 - **SHAP** — instance-level detection contribution analysis
